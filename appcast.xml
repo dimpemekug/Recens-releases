@@ -1,7 +1,19 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>Recens</title>
     <language>it</language>
+    <item>
+      <title>Recens 1.0.0</title>
+      <pubDate>Tue, 22 Dec 2026 09:41:01 +0000</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;&lt;b&gt;🇮🇹&lt;/b&gt; La prima versione di Recens: tutte le app del Mac aggiornate da un posto solo.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Aggiornamenti da Mac App Store, Homebrew e Sparkle in un'unica lista, con «Aggiorna tutto»&lt;/li&gt;&lt;li&gt;Catalogo di Homebrew con categorie, classifiche, raccolte e nuove versioni&lt;/li&gt;&lt;li&gt;App installate con spazio e ultimo uso, e disinstallazione con i file collegati&lt;/li&gt;&lt;li&gt;Pulizia del Mac, file residui e versioni precedenti da ripristinare&lt;/li&gt;&lt;li&gt;Monitor, elementi di avvio, manutenzione e pacchetti Homebrew&lt;/li&gt;&lt;li&gt;Recens si aggiorna da sola&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;b&gt;🇬🇧&lt;/b&gt; The first version of Recens: every app on your Mac, updated from one place.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Updates from the Mac App Store, Homebrew and Sparkle in one list, with Update All&lt;/li&gt;&lt;li&gt;The Homebrew catalog with categories, rankings, collections and new versions&lt;/li&gt;&lt;li&gt;Installed apps with size and last use, and uninstalling with their related files&lt;/li&gt;&lt;li&gt;Mac cleanup, leftover files and previous versions you can restore&lt;/li&gt;&lt;li&gt;Monitor, startup items, maintenance and Homebrew packages&lt;/li&gt;&lt;li&gt;Recens updates itself&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/dimpemekug/Recens-releases/releases/download/v1.0.0/Recens-1.0.0.dmg" length="6128866" type="application/octet-stream" sparkle:edSignature="pZLS+QcsX2TlBULeKZcRFKPSp6aTFmu5iqF0sU7dBwnaFqbHjuCzkWhXFt2KIEYLGwKdOIQ/1N9qfAkp6MkrBg==" />
+    </item>
   </channel>
 </rss>
