@@ -4,6 +4,28 @@
     <title>Recens</title>
     <language>it</language>
     <item>
+      <title>Recens 1.1.0</title>
+      <pubDate>Wed, 30 Dec 2026 10:24:21 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;&lt;b&gt;🇮🇹&lt;/b&gt; Download che si vedono avanzare, più app disinstallate insieme e una guida per chi non ha Homebrew.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Novità&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Disinstalla più app insieme: scegli le app, controlla i file collegati di ognuna e leggi il riepilogo finale&lt;/li&gt;&lt;li&gt;Una guida ti aiuta a installare Homebrew; Recens lo riconosce senza doverla riaprire&lt;/li&gt;&lt;li&gt;«Installa «mas»» nelle Impostazioni, per aggiornare le app del Mac App Store senza aprire lo store&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;b&gt;Miglioramenti&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;La barra mostra l'avanzamento vero dello scaricamento, anche per le installazioni dal catalogo e le adozioni in Homebrew&lt;/li&gt;&lt;li&gt;Durante l'adozione l'app resta aperta finché lo scaricamento non è finito&lt;/li&gt;&lt;li&gt;La pulizia mostra la percentuale e la categoria che sta misurando&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;b&gt;Correzioni&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Lo scaricamento con Homebrew non resta più fermo allo 0% fino all'installazione&lt;/li&gt;&lt;li&gt;La scansione della pulizia non sembra più bloccata sul Cestino&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;b&gt;🇬🇧&lt;/b&gt; Downloads you can watch move, several apps uninstalled at once, and a guide if you don't have Homebrew.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;New&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Uninstall several apps at once: choose them, review the related files of each one, and read the final report&lt;/li&gt;&lt;li&gt;A guide helps you install Homebrew, and Recens notices it without being reopened&lt;/li&gt;&lt;li&gt;Install “mas” from Settings to update Mac App Store apps without opening the store&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;b&gt;Improved&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;The progress bar shows the real download progress, including catalog installs and Homebrew adoptions&lt;/li&gt;&lt;li&gt;While an app is being adopted, it stays open until the download is done&lt;/li&gt;&lt;li&gt;Cleanup shows a percentage and the category it is measuring&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;b&gt;Fixed&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Homebrew downloads no longer sit at 0% until the installation starts&lt;/li&gt;&lt;li&gt;The cleanup scan no longer looks stuck on the Trash&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/dimpemekug/Recens-releases/releases/download/v1.1.0/Recens-1.1.0.dmg" length="6294109" type="application/octet-stream" sparkle:edSignature="2idN1c/Tr1J1oe5n1E2/wnbfBG8ybB0gqxiPzxIT0SupoaKO1jCkf1+2A0tu+Trj7Ju7TmebFq788W2jho80Aw==" />
+    </item>
+    <item>
       <title>Recens 1.0.0</title>
       <pubDate>Tue, 22 Dec 2026 09:41:01 +0000</pubDate>
       <sparkle:version>1</sparkle:version>
