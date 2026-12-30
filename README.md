@@ -39,8 +39,8 @@ Gratuita, senza pubblicità, senza account e senza acquisti in-app.
   dell'app per i giorni che scegli, così puoi tornare indietro.
 - **Catalogo di Homebrew**: migliaia di app per categoria, sviluppatore, raccolta e classifica, da
   installare con un clic.
-- **App installate**: spazio, ultimo uso e provenienza, in elenco o a schede; si disinstallano
-  insieme ai file collegati.
+- **App installate**: spazio, ultimo uso e provenienza, in elenco o a schede; si disinstallano,
+  anche più di una alla volta, insieme ai file collegati.
 - **Pulizia del Mac**: cache, registri e installer divisi per rischio, e i **file residui** delle
   app già tolte, con il motivo per cui sono in elenco.
 - **Strumenti**: monitor del Mac, elementi di avvio, manutenzione e pacchetti Homebrew.
@@ -50,6 +50,7 @@ Gratuita, senza pubblicità, senza account e senza acquisti in-app.
 <p align="center">
   <img src="images/04-discover.jpg" alt="Scopri: il catalogo di Homebrew" width="49%">
   <img src="images/06-cleanup.jpg" alt="Pulizia del Mac" width="49%">
+  <img src="images/11-uninstall.jpg" alt="Disinstallare più app insieme" width="49%">
 </p>
 
 ### Installazione
@@ -60,7 +61,7 @@ Gratuita, senza pubblicità, senza account e senza acquisti in-app.
 
 Requisiti: Mac con chip Apple (Apple silicon) e macOS 15 Sequoia o successivo. Non funziona sui Mac
 con processore Intel. [Homebrew](https://brew.sh) è facoltativo: serve per installare dal catalogo e
-per aggiornare le app che arrivano da lì.
+per aggiornare le app che arrivano da lì. Se manca, una guida nell'app aiuta a installarlo.
 
 L'app è firmata con Developer ID e notarizzata da Apple. Nelle note di ogni release c'è lo SHA-256
 del DMG, per controllarlo con `shasum -a 256 Recens-<versione>.dmg`.
@@ -93,8 +94,8 @@ Free, with no ads, no account, and no in-app purchases.
   the number of days you choose, so you can go back.
 - **Homebrew catalog**: thousands of apps by category, developer, collection, and ranking, installed
   with one click.
-- **Installed apps**: size, last use, and source, as a list or as cards; uninstall them along with
-  their related files.
+- **Installed apps**: size, last use, and source, as a list or as cards; uninstall one or several
+  at once, along with their related files.
 - **Mac cleanup**: caches, logs, and installers sorted by risk, plus the **leftover files** of apps
   you already removed, with the reason each one is listed.
 - **Tools**: Mac monitor, startup items, maintenance, and Homebrew packages.
@@ -103,7 +104,7 @@ Free, with no ads, no account, and no in-app purchases.
 
 <p align="center">
   <img src="images/07-leftovers.jpg" alt="Leftover files" width="49%">
-  <img src="images/10-dark.jpg" alt="Installed apps, dark theme" width="49%">
+  <img src="images/13-dark.jpg" alt="Installed apps, dark theme" width="49%">
 </p>
 
 ### Installation
@@ -114,7 +115,7 @@ Free, with no ads, no account, and no in-app purchases.
 
 Requirements: a Mac with Apple silicon and macOS 15 Sequoia or later. It doesn't run on Intel Macs.
 [Homebrew](https://brew.sh) is optional: you need it to install from the catalog and to update the
-apps that come from it.
+apps that come from it. If it's missing, a guide in the app helps you install it.
 
 The app is signed with Developer ID and notarized by Apple. Each release's notes include the DMG's
 SHA-256, so you can check it with `shasum -a 256 Recens-<version>.dmg`.
